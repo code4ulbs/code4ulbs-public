@@ -1,0 +1,18 @@
+{
+  "title": "Code4ULBS — arhitectură",
+  "description": "Prezentare tehnică despre aplicațiile, serviciile comune și integrările Code4ULBS.",
+  "lang": "ro",
+  "headerTitle": "Code4ULBS · Arhitectură",
+  "storePrefix": "code4ulbs.arch.v2.",
+  "footerHtml": "Surse: <i>site/data/projects.json</i> și diagramele PlantUML din repository-ul Code4ULBS.",
+  "helpNote": "Toate informațiile provin din portofoliul Code4ULBS. Apasă o componentă din diagrame pentru rolul și dependențele ei.",
+  "segments": [
+    {"id":"intro","label":"Context","color":"--navy"},
+    {"id":"platform","label":"Platformă","color":"--blue"},
+    {"id":"flows","label":"Fluxuri","color":"--teal"},
+    {"id":"examples","label":"Aplicații","color":"--gold"},
+    {"id":"operate","label":"Operare","color":"--purple"},
+    {"id":"wrap","label":"Concluzie","color":"--green"}
+  ],
+  "widgets":["basics","practical-diagrams","app-architecture","deployment-models"]
+}

@@ -176,6 +176,7 @@
       "status": "production",
       "version": "1.0.x",
       "url": "https://connect.ulbsibiu.ro",
+      "staging_url": "https://connect.staging.ulbsibiu.ro/app",
       "repos": [
         {
           "name": "ulbs-connect-frontend",
@@ -417,6 +418,7 @@
       "status": "production",
       "version": "1.0.0",
       "url": "https://schedule.ulbsibiu.ro",
+      "staging_url": "https://schedule.staging.ulbsibiu.ro/",
       "repos": [
         {
           "name": "schedule",
@@ -984,6 +986,7 @@
       "tagline": "Gestiunea stagiilor de practică ale studenților",
       "status": "development",
       "url": null,
+      "staging_url": "https://internships.staging.ulbsibiu.ro",
       "repos": [
         {
           "name": "internships",
@@ -1095,6 +1098,7 @@
       "tagline": "Examene grilă: generare de variante și corectare automată",
       "status": "staging",
       "url": null,
+      "staging_url": "https://exams.staging.ulbsibiu.ro",
       "repos": [
         {
           "name": "exams",
@@ -1204,6 +1208,7 @@
       "tagline": "Propunerea, alegerea și gestiunea temelor de licență",
       "status": "production",
       "url": "https://thesis.ulbsibiu.ro",
+      "staging_url": "https://teme-licenta.staging.ulbsibiu.ro",
       "repos": [
         {
           "name": "teme_licenta",
@@ -1505,6 +1510,7 @@
       "tagline": "Site multilingv cu CMS propriu",
       "status": "production",
       "url": "https://inginerie.ulbsibiu.ro/dep.cie/",
+      "staging_url": "https://dep-cie.staging.ulbsibiu.ro",
       "repos": [
         {
           "name": "site_dep_cie",
