@@ -14,5 +14,5 @@
     {"id":"operate","label":"Operare","color":"--purple"},
     {"id":"wrap","label":"Concluzie","color":"--green"}
   ],
-  "widgets":["basics","practical-diagrams","app-architecture","deployment-models"]
+  "widgets":["basics","practical-diagrams","app-architecture","deployment-models","devops-examples"]
 }

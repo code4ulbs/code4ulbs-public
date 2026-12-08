@@ -1484,6 +1484,7 @@
       "name": "UMS proxy",
       "tagline": "Acces controlat la datele din UMS",
       "status": "production",
+      "staging_url": "https://ums-g8.staging.ulbsibiu.ro/ui/",
       "repos": [
         {
           "name": "ums-g8",

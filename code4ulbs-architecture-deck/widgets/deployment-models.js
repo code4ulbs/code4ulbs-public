@@ -13,7 +13,7 @@
     function draw() {
       const v = V[key];
       buttons.replaceChildren(...Object.entries(V).map(([k, x]) => h('button', { class: k === key ? 'on' : '', type: 'button', 'data-tip': 'Arată acest model de deployment.', onclick: () => { key = k; draw(); } }, x.label)));
-      lane.replaceChildren(h('i', { class: 'deploy-dot ' + v.dot, 'aria-hidden': 'true' }), ...v.steps.map(([t, d]) => h('div', { class: 'deploy-step' }, h('strong', {}, t), h('span', { class: 'small' }, d))));
+      lane.replaceChildren(...v.steps.map(([t, d], i) => h('div', { class: 'deploy-step' }, h('span', { class: 'deploy-number' }, String(i + 1).padStart(2, '0')), h('strong', {}, t), h('span', { class: 'deploy-description' }, d))));
       note.replaceChildren(h('b', {}, v.label + ' · '), key === 'vm' ? 'Folosit de exemplu pentru ULBS Connect și partea de producție a Gradis/Plata cu ora.' : key === 'coolify' ? 'Folosit pentru staging la Gradis, Plata cu ora și pentru mediile Docker/Coolify ale mai multor produse.' : 'ULBS Connect folosește EAS; distribuția în magazine este declanșată manual.');
     }
     node.append(h('div', { class: 'flexcol grow', style: { gap: '12px' } }, buttons, lane, note));
